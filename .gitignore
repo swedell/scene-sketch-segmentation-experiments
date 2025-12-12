@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Envs
+.venv/
+venv/
+env/
+
+# Logs / trackers
+wandb/
+logs/
+*.log
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Data
+data/
+datasets/
+raster_sketches/
+vector_sketches/
+captions/
+
+# OS files
+.DS_Store
+Thumbs.db

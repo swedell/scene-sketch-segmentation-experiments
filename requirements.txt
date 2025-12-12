@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+Pillow
+opencv-python
+tqdm
+nltk
+ftfy
+regex
+fvcore
+iopath
+termcolor
+simplejson
+ml_collections
